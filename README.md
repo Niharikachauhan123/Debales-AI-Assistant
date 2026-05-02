@@ -1,7 +1,5 @@
 # Debales AI Agent — LangGraph + RAG + SERP
 
-This is a submission-ready AI Intern Assignment project.
-
 The chatbot works as a **Debales AI assistant**. It uses:
 
 - **LangGraph** for workflow routing
